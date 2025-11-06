@@ -6,8 +6,8 @@ The goal is to analyze environmental conditions contributing to forest fires
 
 🧠 Technologies Used
 
-Python
-Pandas
-NumPy
-Matplotlib & Seaborn
+Python,
+Pandas,
+NumPy,
+Matplotlib & Seaborn,
 Scikit-learn
